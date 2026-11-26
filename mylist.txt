@@ -1,14 +1,40 @@
 # 以下设置为拦截反诈引擎和隐私上报系统
+
 # 电信
 ||vnet.cn^
 ||tydevice.com^
+
 # 联通
 ||dm.wo.com.cn^
+
 # 移动
 ||fxltsbl.com^
+
 # 小米
 ||fraud-detection.engine.miui.com^
 ||flash.sec.miui.com^
+
+# 以下设置为拦截一键登录隐私搜集系统
+
+# 电信一键登录
+||id.189.cn^
+||e.189.cn^
+||open.e.189.cn^
+
+# 联通一键登录
+||enrichgw.10010.com^
+||nisportal.10010.com^
+||opencloud.wostore.cn^
+||auth.wosms.cn^
+||ms.zzx9.cn^
+
+# 移动一键登录
+||onekey.cmpassport.com
+||www.cmpassport.com
+||config.cmpassport.com
+||log2.cmpassport.com
+||cmsdk.cmpassport.com
+
 
 # 以下设置为需要屏蔽的网址（按字母排序）
 ||72kjmb.com^
@@ -27,6 +53,7 @@
 ||anzhi.com^
 ||appsad.cn^
 ||app-measurement.com^
+||app-ads-services.com^
 ||bxsnews.com^
 ||ccgle.com^
 ||changshengmobi.com^
@@ -120,6 +147,10 @@
 ||adwbs.ximalaya.com^
 ||adse.wsa.ximalaya.com^
 ||ad-incentive.ximalaya.com^
+
+#以下设置为拦截多邻国国区
+||duolingo.cn^
+||adjust.com^
 
 # 以下设置为阻止APP获取并跟踪用户数据
 ||app-measurement.com^
