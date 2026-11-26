@@ -150,7 +150,6 @@
 
 #以下设置为拦截多邻国国区
 ||duolingo.cn^
-||adjust.com^
 
 # 以下设置为阻止APP获取并跟踪用户数据
 ||app-measurement.com^
