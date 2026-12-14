@@ -1,0 +1,44 @@
+# 以下设置为拦截反诈引擎和隐私上报系统
+
+# 电信
+||vnet.cn^
+||tydevice.com^
+
+# 联通
+||dm.wo.com.cn^
+
+# 移动
+||fxltsbl.com^
+
+# 小米
+||fraud-detection.engine.miui.com^
+||flash.sec.miui.com^
+
+# 以下设置为拦截一键登录隐私搜集系统
+
+# 电信一键登录
+||id.189.cn^
+||e.189.cn^
+||open.e.189.cn^
+
+# 联通一键登录
+||enrichgw.10010.com^
+||nisportal.10010.com^
+||opencloud.wostore.cn^
+||auth.wosms.cn^
+||ms.zzx9.cn^
+
+# 移动一键登录
+||onekey.cmpassport.com^
+||www.cmpassport.com^
+||config.cmpassport.com^
+||log2.cmpassport.com^
+||cmsdk.cmpassport.com^
+
+# 拦截谷歌隐私收集系统
+||app-ads-services.com^
+||app-analytics-services.com^
+||app-measurement.com^
+
+# 拦截百度流量统计系统
+||hm.baidu.com^
