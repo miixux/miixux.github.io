@@ -1,48 +1,19 @@
-# 以下设置为拦截反诈引擎和隐私上报系统
+# 拦截国际APP直接访问互联网
+||duolingo.com^
+||instagram.com^
+||facebook.com^
+||cdninstagram.com^
+||youtube.com^
+||x.com^
 
-# 电信
-||vnet.cn^
-||tydevice.com^
-
-# 联通
-||dm.wo.com.cn^
-
-# 移动
-||fxltsbl.com^
-
-# 小米
-||fraud-detection.engine.miui.com^
-||flash.sec.miui.com^
-
-# 以下设置为拦截一键登录隐私搜集系统
-
-# 电信一键登录
-||id.189.cn^
-||e.189.cn^
-||open.e.189.cn^
-
-# 联通一键登录
-||enrichgw.10010.com^
-||nisportal.10010.com^
-||opencloud.wostore.cn^
-||auth.wosms.cn^
-||ms.zzx9.cn^
-
-# 移动一键登录
-||onekey.cmpassport.com
-||www.cmpassport.com
-||config.cmpassport.com
-||log2.cmpassport.com
-||cmsdk.cmpassport.com
-
-
-# 以下设置为需要屏蔽的网址（按字母排序）
+# 需要屏蔽的网址（按字母排序）
 ||72kjmb.com^
 ||88lajs3.com^
 ||97bike.com^
 ||advast.cn^
 ||adfunlink.com^
 ||adhub.ly.com^
+||adjust.com^
 ||adtianmai.com^
 ||adukwai.com^
 ||adwanji.com^
@@ -52,8 +23,6 @@
 ||anythinktech.com^
 ||anzhi.com^
 ||appsad.cn^
-||app-measurement.com^
-||app-ads-services.com^
 ||bxsnews.com^
 ||ccgle.com^
 ||changshengmobi.com^
@@ -118,7 +87,7 @@
 ||picbf.com^
 ||qewbn.com^
 
-# 以下设置为拦截百度广告
+# 拦截百度广告
 ||appvideo.xiaodutv.com^
 ||sfvideo.xiaodutv.com^
 ||nsclickvideo.xiaodutv.com^
@@ -131,30 +100,31 @@
 ||shifen.com^
 ||bcebos.com^
 
-#以下设置为拦截京东广告
+# 拦截京东广告
 ||jpush.com^
+||im-x.jd.com^
+||dsp-x.jd.com^
+||xlog.jd.com^
+||janapi.jd.com^
 
-#以下设置为拦截腾讯广告
+# 拦截腾讯广告
 ||v2mi.gdt.qq.com^
 ||wxa.wxs.qq.com^
 
-#以下设置为拦截菜鸟裹裹广告
+# 拦截菜鸟裹裹广告
 ||adashx.ut.cainiao.com^
 
-# 以下设置为拦截喜马拉雅广告
+# 拦截喜马拉雅广告
 ||adbehavior.ximalaya.com^
 ||adse.ximalaya.com^
 ||adwbs.ximalaya.com^
 ||adse.wsa.ximalaya.com^
 ||ad-incentive.ximalaya.com^
 
-#以下设置为拦截多邻国国区
+# 拦截多邻国APP中国区
 ||duolingo.cn^
 
-# 以下设置为阻止APP获取并跟踪用户数据
-||app-measurement.com^
-
-# 以下设置为需要放行的网址
+# 需要放行的网址
 @@||g.live.com^$important
 @@||s.click.taobao.com^$important
 @@||ipassport.ele.me^$important
