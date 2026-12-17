@@ -1,3 +1,31 @@
+# 京ICP备11000964号（中国联合网络通信集团有限公司 ）
+||10010.cn^
+||10010.com^
+||10010.com.cn^
+||10010.net^
+||chinaunicom.cn^
+||chinaunicom.com^
+||chinaunicom.com.cn^
+||chinaunicom-a.com^
+||chinaunicombidding.cn^
+||cuecp.cn^
+||cupb.cn^
+||gnoc.com.cn^
+||unicom.net.cn^
+||wo.cn^
+||wo.com.cn^
+
+#  京ICP备17006367号（联通在线信息科技有限公司）
+||114credit.cn^
+||114credit.com^
+||smartont.net^
+||wo186.tv^
+||vpmail.cn^
+||wo116114.com^
+||wo-adv.cn^
+||wojiazongguan.cn^
+||wosms.cn^
+
 # 粤ICP备13072090号（广州神马移动信息科技有限公司）
 ||kkedulive.com^
 ||kkentlive.com^
