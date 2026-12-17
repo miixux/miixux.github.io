@@ -590,6 +590,7 @@
 ||junyunkeji.xyz^
 
 # 粤ICP备12056275号（深圳市和讯华谷信息技术有限公司）
+||21cn6.com……
 ||gptbots.cn^
 ||japps.cn^
 ||jglinks.cn^
@@ -608,6 +609,8 @@
 ||moonfox.cn^
 ||pushcfg.com^
 ||srcgptbots.com^
+||urora.cn^
+||wosms6.cn^
 
 # 闽ICP备15018608号（厦门铠甲网络股份有限公司）
 ||00257.com^
@@ -1222,3 +1225,63 @@
 ||51miaosheng.com.cn^
 ||1miaosheng.cn^
 ||huhushengqian.com.cn^
+
+# 沪ICP备2023013790号（ 上海掌之淘信息技术有限公司 ）
+||3bai.com^
+||accuratead.cn^
+||aiwoge.com^
+||awstar.net^
+||c5h.cn^
+||dutils.com^
+||fcommon.cn^
+||flysleep.cn^
+||mob.com^
+||mobsdk.com^
+||mobsdks.com^
+||mobsurl.com^
+||mobeyedata.com^
+||mobdeveloper.com^
+||miguku.com^
+||obverify.com^
+||pg58.cn^
+||t4m.cn^
+||tec72.com^
+||tec74.com^
+||tec75.com^
+||sharesdk.cn^
+||sharelinkcard.com^
+||sharesdk.cn^
+||smarttel.cn^
+||smartsongshu.cn^
+||smartsongsu.com^
+||smartsquirrel.net^
+||share2dlink.com^
+||yksdks.com^
+||z1s.cn^
+||zztfly.com^
+
+# 京ICP备2024092411号（北京空山信息技术有限公司）
+||abcdefgaijkl.com^
+||abcdegghijkl.com^
+||ahdohpiechei.com^
+||ahdohpiechei.com^
+||alphawebzzz.com^
+||clipspacexyy.com^
+||clipspacexyy.com^
+||datapixelzzx.com^
+||dooquuequezi.com^
+||flexcloudyz.com^
+||gliderboxxyy.com^
+||ijklmnopqrst.com^
+||lmnopqrstuvw.com^
+||netvisorhub.com^
+||opqrsduvwxyz.com^
+||qrstuvwxyzab.com^
+||quantazoomz.com^
+||roongeimahwo.com^
+||stormfluxixx.com^
+||taishoopecei.com^
+||techvortexz1.com^
+||xionguamaqui.com^
+||zeicaefiegoh.com^
+||zonerushappz.com^
