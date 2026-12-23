@@ -24,6 +24,7 @@
 ||anzhi.com^
 ||appsad.cn^
 ||bxsnews.com^
+||bvglb.com^
 ||ccgle.com^
 ||changshengmobi.com^
 ||cr-nielsen.com^
@@ -39,6 +40,7 @@
 ||doubleclick-cn.net^
 ||fengkongcloud.com^
 ||focusmob.cn^
+||ghostchu.com^
 ||guorentao.com^
 ||h1n.co^
 ||hcqsuqq.cn^
@@ -64,6 +66,7 @@
 ||stgowan.com^
 ||sspcloud.cn^
 ||tdns6.com^
+||tfogc.com^
 ||timewit.cn^
 ||usertrust.com^
 ||xinyhongyuan.com^
