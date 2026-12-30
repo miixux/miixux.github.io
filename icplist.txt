@@ -30,33 +30,36 @@
 ||googlers-cn.com^
 ||googleadservices-cn.com^
 
-# 京ICP备2024092411号（北京空山信息技术有限公司）
-||abcdefgaijkl.com^
-||wiebaijitamo.com^
-||abcdegghijkl.com^
-||opqrsduvwxyz.com^
-||zyxwvutsrqpo.com^
-||clipspacexyy.com^
-||netvisorhub.com^
-||lmnopqrstuvw.com^
-||quantazoomz.com^
-||stormfluxixx.com^
-||datapixelzzx.com^
-||ijklmnopqrst.com^
-||flexcloudyz.com^
-||dooquuequezi.com^
-||taishoopecei.com^
-||qrstuvwxyzab.com^
-||zeicaefiegoh.com^
-||zonerushappz.com^
-||techvortexz1.com^
-||alphawebzzz.com^
-||gliderboxxyy.com^
-||ahdohpiechei.com^
-||xionguamaqui.com^
-||gaetausohyei.com^
-||roongeimahwo.com^
-||kaiwaijaicai.com^
+# 京ICP备12032080号（北京金山云网络技术有限公司）
+||ecoksyun.com^
+||kcdnvip.cn^
+||kcdnvip.com^
+||kingcloud.com^
+||kingcloudad.com^
+||ks-cdn.com^
+||kscloudapi.com^
+||ksc-test.com^
+||ksycdn.cn^
+||ksymos.com^
+||ksyna.com^
+||ksyun.com^
+||ksyun.net^
+||ksyunad.com^
+||ksyuncdn.com^
+||ksyuncdn-k1.com^
+||ksyuncdn-k2.com^
+||ksyuncdn-k3.com^
+||ksyuncdn-k4.com^
+||ksyuncdn-k5.com^
+||ksyuncf.com^
+||ksyuncs.com^
+||ksyungslb.com^
+||ksyunjiasu.cn^
+||ksyunkcr.com^
+||ksyunv5.com^
+||ksyunv7.com^
+||ksyunwaf.com^
+||wpscs.cn^
 
 # 沪ICP备14048712号（上海瑞狮网络科技有限公司）
 ||advlion.com^
