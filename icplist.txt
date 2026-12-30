@@ -1288,3 +1288,13 @@
 ||xionguamaqui.com^
 ||zeicaefiegoh.com^
 ||zonerushappz.com^
+
+# 京ICP备2023034336号（北京泛连科技有限公司）
+||adfunlink.com^
+||funlinkads.com^
+||funlinkads.cn^
+||funlinkuni.com^
+
+# 京ICP备2024063371号（北京欢效网络科技有限公司）
+||366la.cn^
+||adhuanxiao.com^
