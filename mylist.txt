@@ -39,6 +39,7 @@
 ||dmrtb.com^
 ||doubleclick.net^
 ||doubleclick-cn.net^
+||e-189.21cn.com^
 ||fengkongcloud.com^
 ||focusmob.cn^
 ||fwxybj.com.cn^
@@ -116,6 +117,8 @@
 # 拦截腾讯广告
 ||v2mi.gdt.qq.com^
 ||wxa.wxs.qq.com^
+||common6.y.qq.com^
+||t.y.qq.com^
 
 # 拦截菜鸟裹裹广告
 ||adashx.ut.cainiao.com^
@@ -124,9 +127,16 @@
 ||adbehavior.ximalaya.com^
 ||ad.c4.ximalaya.com^
 ||adse.ximalaya.com^
-||adwbs.ximalaya.com^
 ||adse.wsa.ximalaya.com^
+||adwbs.ximalaya.com^
 ||ad-incentive.ximalaya.com^
+||pns.ximalaya.com^
+||web.c.ximalaya.com^
+||mobile-alt.c4.ximalaya.com^
+||mobile.c.ximalaya.com^
+||mobile.tx.ximalaya.com^
+||mres.ximalaya.com^
+||mres-alt.ximalaya.com^
 
 # 拦截多邻国APP中国区
 ||duolingo.cn^
