@@ -1298,3 +1298,24 @@
 # 京ICP备2024063371号（北京欢效网络科技有限公司）
 ||366la.cn^
 ||adhuanxiao.com^
+
+# 粤ICP备19047476号（深圳市素人网络科技有限公司）
+||adevo.cn^
+||adprod.cn^
+||baizlink.com^
+||baizlink.top^
+||ctjpqg.cn^
+||downloads.ltd^
+||haizhlink.com^
+||laiaiquming.com^
+||mktad.cn^
+||overflo.cn^
+||quminga.com^
+||quminglemei.com^
+||thtduh.cn^
+||tsyouto.cn^
+||ttlaosiji.cn^
+||ttlaosiji.top^
+||ttnvsiji.top^
+||uxhbai.cn^
+||zuimeitianqi.top^
