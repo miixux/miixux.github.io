@@ -23,7 +23,6 @@
 ||anythinktech.com^
 ||anzhi.com^
 ||appsad.cn^
-||apple-dns.cn^
 ||bxsnews.com^
 ||bvglb.com^
 ||ccgle.com^
