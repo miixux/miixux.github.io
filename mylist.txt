@@ -23,6 +23,7 @@
 ||anythinktech.com^
 ||anzhi.com^
 ||appsad.cn^
+||apple-dns.cn^
 ||bxsnews.com^
 ||bvglb.com^
 ||ccgle.com^
@@ -40,6 +41,7 @@
 ||doubleclick-cn.net^
 ||fengkongcloud.com^
 ||focusmob.cn^
+||fwxybj.com.cn^
 ||ghostchu.com^
 ||guorentao.com^
 ||h1n.co^
@@ -47,7 +49,6 @@
 ||hrgsyt.com^
 ||hrmobi.cn^
 ||huazirc.com^
-||fwxybj.com.cn^
 ||ietheivaicai.com^
 ||indata.com^
 ||jialiangad.com^
@@ -110,6 +111,7 @@
 ||dsp-x.jd.com^
 ||xlog.jd.com^
 ||janapi.jd.com^
+||qianxun.com^
 
 # 拦截腾讯广告
 ||v2mi.gdt.qq.com^
@@ -120,6 +122,7 @@
 
 # 拦截喜马拉雅广告
 ||adbehavior.ximalaya.com^
+||ad.c4.ximalaya.com^
 ||adse.ximalaya.com^
 ||adwbs.ximalaya.com^
 ||adse.wsa.ximalaya.com^
