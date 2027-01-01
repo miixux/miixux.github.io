@@ -111,7 +111,6 @@
 ||dsp-x.jd.com^
 ||xlog.jd.com^
 ||janapi.jd.com^
-||qianxun.com^
 
 # 拦截腾讯广告
 ||v2mi.gdt.qq.com^
